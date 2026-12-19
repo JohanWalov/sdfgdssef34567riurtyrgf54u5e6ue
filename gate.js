@@ -10,7 +10,7 @@
   'use strict';
 
   // SHA-256 of the password (the literal password is not stored here).
-  var PASS_HASH = '9b820b355d93381ea0e34f4bc6e4d7ee6b2d55ec2c9e6dea764ec244deacaf28';
+  var PASS_HASH = '9d6425a34c1dce2e7e9ea1e4376de4518f8a5598542170c896a7406544f474c0';
   var STORAGE_KEY = 'pf_unlocked';
   var CONTACT_URL = 'https://www.techmagic.co/';
 
